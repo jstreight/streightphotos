@@ -98,11 +98,11 @@ images.forEach((img, index)=> {
         openOverlay3(`images/newzealand/${index}.jpg`)
         right.addEventListener('click', () => {
             index ++
-            openOverlay(`images/newzealand/${index}.jpg`)
+            openOverlay3(`images/newzealand/${index}.jpg`)
         });
         left.addEventListener('click', () => {
             index --
-            openOverlay(`images/newzealand/${index}.jpg`)
+            openOverlay3(`images/newzealand/${index}.jpg`)
         });
     });
 });
