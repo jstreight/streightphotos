@@ -406,7 +406,7 @@ h1{
     justify-content: center;
     border-radius: 5vw;
     opacity:0;
-    background: #00000052;
+    background: #000000d5;
     text-align: center;
     z-index: 2;
     animation: fadeup 4s forwards;
@@ -516,7 +516,7 @@ h1{
 
 .image-title{
     opacity:0;
-    background: #00000052;
+    background: #0000008a;
     position: absolute;
     text-align: center;
     width:60vw;
