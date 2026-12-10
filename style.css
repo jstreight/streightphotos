@@ -719,28 +719,17 @@ input{
         font-size: 8vw;
     }
 
-    .overlay,.overlay2{
+    .overlay,.overlay2,.overlay3{
         overflow-x: scroll;
     }
 
-    .img-wrap img{
+    #img-wrap3,#img-wrap2,#img-wrap{
         justify-content: center;
         align-items: center;
         align-self: center;
         margin:0 auto;
-        height:100vh;
+        height:50vh;
         width: 900vw;
-        overflow-x: visible;
-    }
-
-    .img-wrap2 img{
-        justify-content: center;
-        align-items: center;
-        align-self: center;
-        height:100vh;
-        width: 900vw;
-        margin:0 auto;
-        width: fit-content;
         overflow-x: visible;
     }
 
